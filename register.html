@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Create your Harvest learner account and start building practical skills."><meta name="theme-color" content="#16A085"><script src="js/theme.js"></script>
+  <title>Create your account | Harvest</title>
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/components.css"><link rel="stylesheet" href="css/pages.css"><link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><nav class="navbar container" aria-label="Main navigation">
+    <a class="brand" href="index.html"><img class="brand-logo-light" src="assets/images/harvest-logo-compact.svg" alt="Harvest" width="196" height="44"><img class="brand-logo-dark" src="assets/images/harvest-logo-compact-inverse.svg" alt="" aria-hidden="true" width="196" height="44"></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+    <ul class="nav-links"><li><a href="index.html">Home</a></li><li><a href="courses.html">Courses</a></li><li><a href="about.html">About</a></li><li><a href="contact.html">Contact</a></li></ul>
+    <div class="nav-actions"><a class="btn btn-quiet login-link" href="login.html">Log in</a><button class="icon-button theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark mode" title="Switch to dark mode" aria-pressed="false"><i class="fa-solid fa-moon" data-theme-icon aria-hidden="true"></i></button><button class="icon-button" type="button" data-cart-open aria-label="Open shopping cart"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i><span class="cart-count" data-cart-count>0</span></button><a class="btn btn-primary register-link" href="register.html" aria-current="page">Get started</a></div>
+  </nav></header>
+  <main class="auth-page" id="main">
+    <aside class="auth-aside"><div class="auth-aside-copy"><span class="eyebrow" style="color:#BDEDE1">Start something good</span><h1>Make room for what’s next.</h1><p>Create your free account and find practical, expert-led learning for your goals.</p></div><div class="auth-aside-foot">Practical learning for your next chapter.</div></aside>
+    <section class="auth-content"><div class="auth-card"><span class="eyebrow">Join Harvest</span><h2>Create your account</h2><p>Your next skill starts with a few details.</p>
+      <form class="auth-form" id="registerForm" novalidate>
+        <div class="field"><label for="registerName">Full name</label><input class="form-control" id="registerName" name="name" autocomplete="name" required minlength="2" placeholder="Your full name"><span class="form-error" data-error-for="registerName"></span></div>
+        <div class="field"><label for="registerEmail">Email address</label><input class="form-control" id="registerEmail" name="email" type="email" autocomplete="email" required placeholder="you@example.com"><span class="form-error" data-error-for="registerEmail"></span></div>
+        <div class="field"><label for="registerPassword">Password</label><div class="password-wrap"><input class="form-control" id="registerPassword" name="password" type="password" autocomplete="new-password" required minlength="8" placeholder="At least 8 characters"><button class="password-toggle" type="button" data-password-toggle="registerPassword" aria-label="Show password"><i class="fa-regular fa-eye" aria-hidden="true"></i></button></div><span class="form-error" data-error-for="registerPassword"></span></div>
+        <div class="field"><label for="registerConfirm">Confirm password</label><div class="password-wrap"><input class="form-control" id="registerConfirm" name="confirmPassword" type="password" autocomplete="new-password" required minlength="8" placeholder="Enter your password again"><button class="password-toggle" type="button" data-password-toggle="registerConfirm" aria-label="Show password"><i class="fa-regular fa-eye" aria-hidden="true"></i></button></div><span class="form-error" data-error-for="registerConfirm"></span></div>
+        <div><label class="checkbox-row"><input id="registerTerms" type="checkbox" name="terms" required> I understand account creation is a frontend demo.</label><span class="form-error" data-error-for="registerTerms"></span></div>
+        <button class="btn btn-primary btn-block" type="submit">Create account</button><p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+      <p class="auth-switch">Already have an account? <a href="login.html">Log in</a></p>
+      <div class="demo-notice"><strong>Demo experience:</strong> registration is validated in your browser only. No account is created until a backend is connected.</div>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="container"><div class="footer-grid">
+    <div class="footer-brand"><a class="brand" href="index.html"><img src="assets/images/harvest-logo-inverse.svg" alt="Harvest" width="238" height="56"></a><p>Practical learning for people ready to grow. Find your next skill and make it count.</p><div class="social-links"><a href="https://www.linkedin.com/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a><a href="https://www.instagram.com/" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a><a href="https://www.youtube.com/" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a></div></div>
+    <div class="footer-column"><h2>Explore</h2><a href="index.html">Home</a><a href="courses.html">All courses</a><a href="about.html">About Harvest</a></div><div class="footer-column"><h2>Help</h2><a href="contact.html">Contact us</a><a href="contact.html#faqs">FAQs</a><a href="login.html">Learner login</a></div><div class="footer-column"><h2>Get started</h2><a href="register.html">Create an account</a><a href="courses.html?category=development">Development</a><a href="courses.html?category=design">Design</a></div>
+  </div><div class="footer-bottom"><p>© 2026 Harvest Learning. All rights reserved.</p><p>Built for curious minds and growing careers.</p></div></div></footer>
+  <div class="toast" role="status" aria-live="polite" data-toast></div>
+  <script src="js/cart.js" defer></script><script src="js/main.js" defer></script><script src="js/auth.js" defer></script>
+</body>
+</html>
